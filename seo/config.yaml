@@ -1,0 +1,22 @@
+site_url: https://velocity.forum
+blog_path: /blog            # published URL = site_url + blog_path + / + slug
+publish_mode: draft         # draft | published. Flip to published once you trust the output.
+refresh_after_days: 30
+refresh:
+  low_ctr_threshold: 0.02
+  striking_distance: [8, 20]
+  decline_pct: 20
+strapi:
+  collection: articles      # REST plural API id
+  fields:                   # map draft fields -> your Strapi content-type attributes
+    title: title
+    slug: slug
+    body: content           # markdown/richtext attribute
+    meta_description: seoDescription
+    keyword: focusKeyword
+cta:                        # TODO: replace with real URLs
+  read_on: https://velocity.forum/blog
+  grab_it: https://velocity.forum/resources
+  try_it: https://velocity.forum/signup
+  join: https://velocity.forum/community
+  talk_to_us: https://velocity.forum/demo

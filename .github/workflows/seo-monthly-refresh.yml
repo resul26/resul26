@@ -1,0 +1,32 @@
+name: SEO refresh (30-day)
+on:
+  schedule:
+    - cron: "43 8 * * *"   # daily check; skill only touches articles >= 30 days old
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: seo-autopilot
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r seo/scripts/requirements.txt
+      - uses: anthropics/claude-code-action@v1
+        env:
+          STRAPI_URL: ${{ secrets.STRAPI_URL }}
+          STRAPI_TOKEN: ${{ secrets.STRAPI_TOKEN }}
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: "Run the velocity-seo-autopilot skill in Refresh mode."
+          claude_args: "--allowedTools WebSearch,WebFetch,Read,Write,Edit,Bash"
+      - name: Commit state
+        run: |
+          git config user.name "seo-autopilot"
+          git config user.email "seo-autopilot@users.noreply.github.com"
+          git add seo/
+          git diff --cached --quiet || (git commit -m "seo: refresh" && git push)
