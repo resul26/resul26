@@ -144,8 +144,8 @@ def steering(p, x, y, r, angle, hands):
 def scene3(p, t):
     """Parking sensors, lane assist, cruise control, self-driving: each hands the car more."""
     cuts = (0.0, 3.4, 4.8, 6.2, 10.0)
-    stage = max(i for i in range(4) if t >= cuts[i])
-    k = (t - cuts[stage]) / (cuts[stage + 1] - cuts[stage])
+    stage = max([0] + [i for i in range(4) if t >= cuts[i]])
+    k = min(1.0, max(0.0, (t - cuts[stage]) / (cuts[stage + 1] - cuts[stage])))
     with camera(p, t, (0, (450, 820, 1.0)), (10, (450, 800, 1.05))):
         p.rect(-900, -900, 2700, 2700, (170, 166, 160), 0)
         p.rect(170, -900, 360, 2700, (110, 108, 118), 2)

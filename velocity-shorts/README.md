@@ -22,7 +22,7 @@ The look replaces the painted-oil AI clips with drawn, editable scenes.
 - `shorts/common.py`: captions, the character rig, props, camera.
 - `show.py`: picks a short (`SHORT=s3`) and crossfades the scenes.
 - `score.py`: music bed and foley; mixes `narration/<short>.wav` if present.
-- `renders/`: finished MP4s and proof sheets.
+- `renders/`: finished MP4s (1080×1920, re-encoded at CRF 24 for the repo; `out/` holds the full-quality masters) and proof sheets.
 
 ## Narration and captions
 
