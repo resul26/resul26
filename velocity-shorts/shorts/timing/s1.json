@@ -1,0 +1,532 @@
+[
+ [
+  {
+   "word": "Nobody",
+   "start": 1.2,
+   "end": 1.879,
+   "card": 0
+  },
+  {
+   "word": "learns",
+   "start": 1.879,
+   "end": 2.153,
+   "card": 0
+  },
+  {
+   "word": "to",
+   "start": 2.153,
+   "end": 2.426,
+   "card": 0
+  },
+  {
+   "word": "ride",
+   "start": 2.426,
+   "end": 2.7,
+   "card": 0
+  },
+  {
+   "word": "a",
+   "start": 2.8,
+   "end": 2.934,
+   "card": 1
+  },
+  {
+   "word": "bike",
+   "start": 2.934,
+   "end": 3.068,
+   "card": 1
+  },
+  {
+   "word": "efficiently.",
+   "start": 3.068,
+   "end": 3.5,
+   "card": 1
+  },
+  {
+   "word": "You",
+   "start": 4.0,
+   "end": 4.273,
+   "card": 2
+  },
+  {
+   "word": "wobble,",
+   "start": 4.273,
+   "end": 4.748,
+   "card": 2
+  },
+  {
+   "word": "you",
+   "start": 4.748,
+   "end": 5.021,
+   "card": 2
+  },
+  {
+   "word": "overcorrect,",
+   "start": 5.021,
+   "end": 5.9,
+   "card": 2
+  },
+  {
+   "word": "and",
+   "start": 6.0,
+   "end": 6.175,
+   "card": 3
+  },
+  {
+   "word": "you",
+   "start": 6.175,
+   "end": 6.35,
+   "card": 3
+  },
+  {
+   "word": "put",
+   "start": 6.35,
+   "end": 6.525,
+   "card": 3
+  },
+  {
+   "word": "a",
+   "start": 6.525,
+   "end": 6.7,
+   "card": 3
+  },
+  {
+   "word": "foot",
+   "start": 6.8,
+   "end": 6.975,
+   "card": 4
+  },
+  {
+   "word": "down",
+   "start": 6.975,
+   "end": 7.15,
+   "card": 4
+  },
+  {
+   "word": "on",
+   "start": 7.15,
+   "end": 7.325,
+   "card": 4
+  },
+  {
+   "word": "the",
+   "start": 7.325,
+   "end": 7.5,
+   "card": 4
+  },
+  {
+   "word": "warm",
+   "start": 7.6,
+   "end": 7.894,
+   "card": 5
+  },
+  {
+   "word": "summer",
+   "start": 7.894,
+   "end": 8.406,
+   "card": 5
+  },
+  {
+   "word": "road.",
+   "start": 8.406,
+   "end": 8.7,
+   "card": 5
+  }
+ ],
+ [
+  {
+   "word": "Now",
+   "start": 0.8,
+   "end": 1.001,
+   "card": 6
+  },
+  {
+   "word": "picture",
+   "start": 1.001,
+   "end": 1.35,
+   "card": 6
+  },
+  {
+   "word": "a",
+   "start": 1.35,
+   "end": 1.551,
+   "card": 6
+  },
+  {
+   "word": "parent",
+   "start": 1.551,
+   "end": 1.9,
+   "card": 6
+  },
+  {
+   "word": "who",
+   "start": 2.0,
+   "end": 2.201,
+   "card": 7
+  },
+  {
+   "word": "charges",
+   "start": 2.201,
+   "end": 2.55,
+   "card": 7
+  },
+  {
+   "word": "a",
+   "start": 2.55,
+   "end": 2.751,
+   "card": 7
+  },
+  {
+   "word": "shiny",
+   "start": 2.751,
+   "end": 3.1,
+   "card": 7
+  },
+  {
+   "word": "coin",
+   "start": 3.2,
+   "end": 3.441,
+   "card": 8
+  },
+  {
+   "word": "for",
+   "start": 3.441,
+   "end": 3.682,
+   "card": 8
+  },
+  {
+   "word": "every",
+   "start": 3.682,
+   "end": 4.28,
+   "card": 8
+  },
+  {
+   "word": "single",
+   "start": 4.28,
+   "end": 4.7,
+   "card": 8
+  },
+  {
+   "word": "wobble.",
+   "start": 4.8,
+   "end": 5.3,
+   "card": 9
+  },
+  {
+   "word": "That",
+   "start": 6.0,
+   "end": 6.201,
+   "card": 10
+  },
+  {
+   "word": "little",
+   "start": 6.201,
+   "end": 6.55,
+   "card": 10
+  },
+  {
+   "word": "rider",
+   "start": 6.55,
+   "end": 6.899,
+   "card": 10
+  },
+  {
+   "word": "would",
+   "start": 6.899,
+   "end": 7.1,
+   "card": 10
+  },
+  {
+   "word": "never",
+   "start": 7.2,
+   "end": 7.549,
+   "card": 11
+  },
+  {
+   "word": "climb",
+   "start": 7.549,
+   "end": 7.75,
+   "card": 11
+  },
+  {
+   "word": "back",
+   "start": 7.75,
+   "end": 7.951,
+   "card": 11
+  },
+  {
+   "word": "onto",
+   "start": 7.951,
+   "end": 8.3,
+   "card": 11
+  },
+  {
+   "word": "the",
+   "start": 8.4,
+   "end": 8.75,
+   "card": 12
+  },
+  {
+   "word": "bike.",
+   "start": 8.75,
+   "end": 9.1,
+   "card": 12
+  }
+ ],
+ [
+  {
+   "word": "That",
+   "start": 1.2,
+   "end": 1.375,
+   "card": 13
+  },
+  {
+   "word": "is",
+   "start": 1.375,
+   "end": 1.55,
+   "card": 13
+  },
+  {
+   "word": "what",
+   "start": 1.55,
+   "end": 1.725,
+   "card": 13
+  },
+  {
+   "word": "a",
+   "start": 1.725,
+   "end": 1.9,
+   "card": 13
+  },
+  {
+   "word": "usage",
+   "start": 2.0,
+   "end": 2.404,
+   "card": 14
+  },
+  {
+   "word": "cap",
+   "start": 2.404,
+   "end": 2.636,
+   "card": 14
+  },
+  {
+   "word": "does",
+   "start": 2.636,
+   "end": 2.868,
+   "card": 14
+  },
+  {
+   "word": "to",
+   "start": 2.868,
+   "end": 3.1,
+   "card": 14
+  },
+  {
+   "word": "people",
+   "start": 3.2,
+   "end": 3.676,
+   "card": 15
+  },
+  {
+   "word": "learning",
+   "start": 3.676,
+   "end": 4.153,
+   "card": 15
+  },
+  {
+   "word": "AI",
+   "start": 4.153,
+   "end": 4.426,
+   "card": 15
+  },
+  {
+   "word": "at",
+   "start": 4.426,
+   "end": 4.7,
+   "card": 15
+  },
+  {
+   "word": "work.",
+   "start": 4.8,
+   "end": 5.3,
+   "card": 16
+  },
+  {
+   "word": "Early",
+   "start": 6.0,
+   "end": 6.275,
+   "card": 17
+  },
+  {
+   "word": "mistakes",
+   "start": 6.275,
+   "end": 6.667,
+   "card": 17
+  },
+  {
+   "word": "aren't",
+   "start": 6.667,
+   "end": 6.942,
+   "card": 17
+  },
+  {
+   "word": "a",
+   "start": 6.942,
+   "end": 7.1,
+   "card": 17
+  },
+  {
+   "word": "cost,",
+   "start": 7.2,
+   "end": 7.9,
+   "card": 18
+  },
+  {
+   "word": "they're",
+   "start": 8.0,
+   "end": 8.255,
+   "card": 19
+  },
+  {
+   "word": "tuition.",
+   "start": 8.255,
+   "end": 8.7,
+   "card": 19
+  }
+ ],
+ [
+  {
+   "word": "The",
+   "start": 1.2,
+   "end": 1.348,
+   "card": 20
+  },
+  {
+   "word": "biggest",
+   "start": 1.348,
+   "end": 1.605,
+   "card": 20
+  },
+  {
+   "word": "bills",
+   "start": 1.605,
+   "end": 1.752,
+   "card": 20
+  },
+  {
+   "word": "come",
+   "start": 1.752,
+   "end": 1.9,
+   "card": 20
+  },
+  {
+   "word": "from",
+   "start": 2.0,
+   "end": 2.241,
+   "card": 21
+  },
+  {
+   "word": "machines",
+   "start": 2.241,
+   "end": 2.839,
+   "card": 21
+  },
+  {
+   "word": "running",
+   "start": 2.839,
+   "end": 3.259,
+   "card": 21
+  },
+  {
+   "word": "all",
+   "start": 3.259,
+   "end": 3.5,
+   "card": 21
+  },
+  {
+   "word": "day",
+   "start": 3.6,
+   "end": 3.85,
+   "card": 22
+  },
+  {
+   "word": "long,",
+   "start": 3.85,
+   "end": 4.1,
+   "card": 22
+  },
+  {
+   "word": "never",
+   "start": 4.4,
+   "end": 4.82,
+   "card": 23
+  },
+  {
+   "word": "from",
+   "start": 4.82,
+   "end": 5.061,
+   "card": 23
+  },
+  {
+   "word": "people",
+   "start": 5.061,
+   "end": 5.48,
+   "card": 23
+  },
+  {
+   "word": "learning,",
+   "start": 5.48,
+   "end": 5.9,
+   "card": 23
+  },
+  {
+   "word": "so",
+   "start": 6.0,
+   "end": 6.316,
+   "card": 24
+  },
+  {
+   "word": "let",
+   "start": 6.316,
+   "end": 6.633,
+   "card": 24
+  },
+  {
+   "word": "the",
+   "start": 6.633,
+   "end": 6.949,
+   "card": 24
+  },
+  {
+   "word": "training",
+   "start": 6.949,
+   "end": 7.5,
+   "card": 24
+  },
+  {
+   "word": "wheels",
+   "start": 7.6,
+   "end": 7.832,
+   "card": 25
+  },
+  {
+   "word": "come",
+   "start": 7.832,
+   "end": 8.064,
+   "card": 25
+  },
+  {
+   "word": "off",
+   "start": 8.064,
+   "end": 8.296,
+   "card": 25
+  },
+  {
+   "word": "slowly.",
+   "start": 8.296,
+   "end": 8.7,
+   "card": 25
+  }
+ ]
+]

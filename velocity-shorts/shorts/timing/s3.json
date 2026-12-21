@@ -1,0 +1,538 @@
+[
+ [
+  {
+   "word": "My",
+   "start": 0.8,
+   "end": 1.175,
+   "card": 0
+  },
+  {
+   "word": "son",
+   "start": 1.175,
+   "end": 1.55,
+   "card": 0
+  },
+  {
+   "word": "TK",
+   "start": 1.55,
+   "end": 1.925,
+   "card": 0
+  },
+  {
+   "word": "three-D",
+   "start": 1.925,
+   "end": 2.3,
+   "card": 0
+  },
+  {
+   "word": "printed",
+   "start": 2.4,
+   "end": 2.829,
+   "card": 1
+  },
+  {
+   "word": "thirty",
+   "start": 2.829,
+   "end": 3.259,
+   "card": 1
+  },
+  {
+   "word": "tiny",
+   "start": 3.259,
+   "end": 3.688,
+   "card": 1
+  },
+  {
+   "word": "tortoises",
+   "start": 3.688,
+   "end": 4.3,
+   "card": 1
+  },
+  {
+   "word": "for",
+   "start": 4.4,
+   "end": 4.601,
+   "card": 2
+  },
+  {
+   "word": "every",
+   "start": 4.601,
+   "end": 5.099,
+   "card": 2
+  },
+  {
+   "word": "kid",
+   "start": 5.099,
+   "end": 5.299,
+   "card": 2
+  },
+  {
+   "word": "in",
+   "start": 5.299,
+   "end": 5.5,
+   "card": 2
+  },
+  {
+   "word": "his",
+   "start": 5.6,
+   "end": 5.95,
+   "card": 3
+  },
+  {
+   "word": "class,",
+   "start": 5.95,
+   "end": 6.3,
+   "card": 3
+  },
+  {
+   "word": "all",
+   "start": 6.4,
+   "end": 6.632,
+   "card": 4
+  },
+  {
+   "word": "because",
+   "start": 6.632,
+   "end": 7.036,
+   "card": 4
+  },
+  {
+   "word": "his",
+   "start": 7.036,
+   "end": 7.268,
+   "card": 4
+  },
+  {
+   "word": "own",
+   "start": 7.268,
+   "end": 7.5,
+   "card": 4
+  },
+  {
+   "word": "pet",
+   "start": 7.6,
+   "end": 7.801,
+   "card": 5
+  },
+  {
+   "word": "tortoise",
+   "start": 7.801,
+   "end": 8.15,
+   "card": 5
+  },
+  {
+   "word": "was",
+   "start": 8.15,
+   "end": 8.351,
+   "card": 5
+  },
+  {
+   "word": "turning",
+   "start": 8.351,
+   "end": 8.7,
+   "card": 5
+  },
+  {
+   "word": "one.",
+   "start": 8.8,
+   "end": 9.3,
+   "card": 6
+  }
+ ],
+ [
+  {
+   "word": "Then",
+   "start": 1.2,
+   "end": 1.401,
+   "card": 7
+  },
+  {
+   "word": "one",
+   "start": 1.401,
+   "end": 1.601,
+   "card": 7
+  },
+  {
+   "word": "afternoon",
+   "start": 1.601,
+   "end": 2.099,
+   "card": 7
+  },
+  {
+   "word": "he",
+   "start": 2.099,
+   "end": 2.3,
+   "card": 7
+  },
+  {
+   "word": "came",
+   "start": 2.4,
+   "end": 2.548,
+   "card": 8
+  },
+  {
+   "word": "to",
+   "start": 2.548,
+   "end": 2.695,
+   "card": 8
+  },
+  {
+   "word": "me",
+   "start": 2.695,
+   "end": 2.843,
+   "card": 8
+  },
+  {
+   "word": "worried,",
+   "start": 2.843,
+   "end": 3.1,
+   "card": 8
+  },
+  {
+   "word": "because",
+   "start": 3.2,
+   "end": 3.604,
+   "card": 9
+  },
+  {
+   "word": "tortoises",
+   "start": 3.604,
+   "end": 4.18,
+   "card": 9
+  },
+  {
+   "word": "occasionally",
+   "start": 4.18,
+   "end": 5.1,
+   "card": 9
+  },
+  {
+   "word": "roll",
+   "start": 5.2,
+   "end": 5.516,
+   "card": 10
+  },
+  {
+   "word": "onto",
+   "start": 5.516,
+   "end": 6.067,
+   "card": 10
+  },
+  {
+   "word": "their",
+   "start": 6.067,
+   "end": 6.384,
+   "card": 10
+  },
+  {
+   "word": "backs",
+   "start": 6.384,
+   "end": 6.7,
+   "card": 10
+  },
+  {
+   "word": "and",
+   "start": 6.8,
+   "end": 7.032,
+   "card": 11
+  },
+  {
+   "word": "struggle",
+   "start": 7.032,
+   "end": 7.436,
+   "card": 11
+  },
+  {
+   "word": "to",
+   "start": 7.436,
+   "end": 7.668,
+   "card": 11
+  },
+  {
+   "word": "turn",
+   "start": 7.668,
+   "end": 7.9,
+   "card": 11
+  },
+  {
+   "word": "themselves",
+   "start": 8.0,
+   "end": 8.411,
+   "card": 12
+  },
+  {
+   "word": "over.",
+   "start": 8.411,
+   "end": 8.7,
+   "card": 12
+  }
+ ],
+ [
+  {
+   "word": "So,",
+   "start": 0.8,
+   "end": 1.075,
+   "card": 13
+  },
+  {
+   "word": "out",
+   "start": 1.075,
+   "end": 1.35,
+   "card": 13
+  },
+  {
+   "word": "in",
+   "start": 1.35,
+   "end": 1.625,
+   "card": 13
+  },
+  {
+   "word": "the",
+   "start": 1.625,
+   "end": 1.9,
+   "card": 13
+  },
+  {
+   "word": "shed,",
+   "start": 2.0,
+   "end": 2.7,
+   "card": 14
+  },
+  {
+   "word": "we",
+   "start": 2.8,
+   "end": 2.977,
+   "card": 15
+  },
+  {
+   "word": "grabbed",
+   "start": 2.977,
+   "end": 3.285,
+   "card": 15
+  },
+  {
+   "word": "a",
+   "start": 3.285,
+   "end": 3.461,
+   "card": 15
+  },
+  {
+   "word": "camera,",
+   "start": 3.461,
+   "end": 3.9,
+   "card": 15
+  },
+  {
+   "word": "wrote",
+   "start": 4.0,
+   "end": 4.367,
+   "card": 16
+  },
+  {
+   "word": "some",
+   "start": 4.367,
+   "end": 4.733,
+   "card": 16
+  },
+  {
+   "word": "code,",
+   "start": 4.733,
+   "end": 5.1,
+   "card": 16
+  },
+  {
+   "word": "and",
+   "start": 5.2,
+   "end": 5.328,
+   "card": 17
+  },
+  {
+   "word": "trained",
+   "start": 5.328,
+   "end": 5.55,
+   "card": 17
+  },
+  {
+   "word": "a",
+   "start": 5.55,
+   "end": 5.678,
+   "card": 17
+  },
+  {
+   "word": "model",
+   "start": 5.678,
+   "end": 5.9,
+   "card": 17
+  },
+  {
+   "word": "to",
+   "start": 6.0,
+   "end": 6.233,
+   "card": 18
+  },
+  {
+   "word": "spot",
+   "start": 6.233,
+   "end": 6.467,
+   "card": 18
+  },
+  {
+   "word": "it.",
+   "start": 6.467,
+   "end": 6.7,
+   "card": 18
+  },
+  {
+   "word": "He",
+   "start": 7.6,
+   "end": 7.975,
+   "card": 19
+  },
+  {
+   "word": "calls",
+   "start": 7.975,
+   "end": 8.35,
+   "card": 19
+  },
+  {
+   "word": "it",
+   "start": 8.35,
+   "end": 8.725,
+   "card": 19
+  },
+  {
+   "word": "TRADS.",
+   "start": 8.725,
+   "end": 9.1,
+   "card": 19
+  }
+ ],
+ [
+  {
+   "word": "So",
+   "start": 0.8,
+   "end": 1.375,
+   "card": 20
+  },
+  {
+   "word": "don't",
+   "start": 1.375,
+   "end": 1.95,
+   "card": 20
+  },
+  {
+   "word": "force",
+   "start": 1.95,
+   "end": 2.525,
+   "card": 20
+  },
+  {
+   "word": "AI",
+   "start": 2.525,
+   "end": 3.1,
+   "card": 20
+  },
+  {
+   "word": "on",
+   "start": 3.2,
+   "end": 3.494,
+   "card": 21
+  },
+  {
+   "word": "your",
+   "start": 3.494,
+   "end": 3.788,
+   "card": 21
+  },
+  {
+   "word": "children.",
+   "start": 3.788,
+   "end": 4.3,
+   "card": 21
+  },
+  {
+   "word": "Connect",
+   "start": 4.4,
+   "end": 4.708,
+   "card": 22
+  },
+  {
+   "word": "it",
+   "start": 4.708,
+   "end": 4.885,
+   "card": 22
+  },
+  {
+   "word": "to",
+   "start": 4.885,
+   "end": 5.061,
+   "card": 22
+  },
+  {
+   "word": "whatever",
+   "start": 5.061,
+   "end": 5.5,
+   "card": 22
+  },
+  {
+   "word": "they",
+   "start": 5.6,
+   "end": 5.777,
+   "card": 23
+  },
+  {
+   "word": "already",
+   "start": 5.777,
+   "end": 6.215,
+   "card": 23
+  },
+  {
+   "word": "care",
+   "start": 6.215,
+   "end": 6.392,
+   "card": 23
+  },
+  {
+   "word": "about,",
+   "start": 6.392,
+   "end": 6.7,
+   "card": 23
+  },
+  {
+   "word": "and",
+   "start": 6.8,
+   "end": 7.041,
+   "card": 24
+  },
+  {
+   "word": "eventually,",
+   "start": 7.041,
+   "end": 7.818,
+   "card": 24
+  },
+  {
+   "word": "they'll",
+   "start": 7.818,
+   "end": 8.059,
+   "card": 24
+  },
+  {
+   "word": "be",
+   "start": 8.059,
+   "end": 8.3,
+   "card": 24
+  },
+  {
+   "word": "teaching",
+   "start": 8.4,
+   "end": 8.845,
+   "card": 25
+  },
+  {
+   "word": "you.",
+   "start": 8.845,
+   "end": 9.1,
+   "card": 25
+  }
+ ]
+]

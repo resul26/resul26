@@ -1,0 +1,562 @@
+[
+ [
+  {
+   "word": "Back",
+   "start": 0.4,
+   "end": 0.577,
+   "card": 0
+  },
+  {
+   "word": "in",
+   "start": 0.577,
+   "end": 0.754,
+   "card": 0
+  },
+  {
+   "word": "February",
+   "start": 0.754,
+   "end": 1.192,
+   "card": 0
+  },
+  {
+   "word": "twenty",
+   "start": 1.192,
+   "end": 1.5,
+   "card": 0
+  },
+  {
+   "word": "twenty-three,",
+   "start": 1.6,
+   "end": 2.3,
+   "card": 1
+  },
+  {
+   "word": "I",
+   "start": 2.8,
+   "end": 2.943,
+   "card": 2
+  },
+  {
+   "word": "gathered",
+   "start": 2.943,
+   "end": 3.297,
+   "card": 2
+  },
+  {
+   "word": "our",
+   "start": 3.297,
+   "end": 3.44,
+   "card": 2
+  },
+  {
+   "word": "developers",
+   "start": 3.44,
+   "end": 3.9,
+   "card": 2
+  },
+  {
+   "word": "to",
+   "start": 4.0,
+   "end": 4.177,
+   "card": 3
+  },
+  {
+   "word": "share",
+   "start": 4.177,
+   "end": 4.354,
+   "card": 3
+  },
+  {
+   "word": "my",
+   "start": 4.354,
+   "end": 4.53,
+   "card": 3
+  },
+  {
+   "word": "excitement",
+   "start": 4.53,
+   "end": 5.1,
+   "card": 3
+  },
+  {
+   "word": "about",
+   "start": 5.2,
+   "end": 5.93,
+   "card": 4
+  },
+  {
+   "word": "ChatGPT",
+   "start": 5.93,
+   "end": 6.35,
+   "card": 4
+  },
+  {
+   "word": "writing",
+   "start": 6.35,
+   "end": 7.08,
+   "card": 4
+  },
+  {
+   "word": "code,",
+   "start": 7.08,
+   "end": 7.5,
+   "card": 4
+  },
+  {
+   "word": "and",
+   "start": 7.6,
+   "end": 7.875,
+   "card": 5
+  },
+  {
+   "word": "was",
+   "start": 7.875,
+   "end": 8.15,
+   "card": 5
+  },
+  {
+   "word": "met",
+   "start": 8.15,
+   "end": 8.425,
+   "card": 5
+  },
+  {
+   "word": "with",
+   "start": 8.425,
+   "end": 8.7,
+   "card": 5
+  },
+  {
+   "word": "folded",
+   "start": 8.8,
+   "end": 9.245,
+   "card": 6
+  },
+  {
+   "word": "arms.",
+   "start": 9.245,
+   "end": 9.5,
+   "card": 6
+  }
+ ],
+ [
+  {
+   "word": "Our",
+   "start": 1.2,
+   "end": 1.358,
+   "card": 7
+  },
+  {
+   "word": "most",
+   "start": 1.358,
+   "end": 1.516,
+   "card": 7
+  },
+  {
+   "word": "senior",
+   "start": 1.516,
+   "end": 1.791,
+   "card": 7
+  },
+  {
+   "word": "developer",
+   "start": 1.791,
+   "end": 2.3,
+   "card": 7
+  },
+  {
+   "word": "asked",
+   "start": 2.4,
+   "end": 2.709,
+   "card": 8
+  },
+  {
+   "word": "whether",
+   "start": 2.709,
+   "end": 3.018,
+   "card": 8
+  },
+  {
+   "word": "everybody",
+   "start": 3.018,
+   "end": 3.722,
+   "card": 8
+  },
+  {
+   "word": "in",
+   "start": 3.722,
+   "end": 3.9,
+   "card": 8
+  },
+  {
+   "word": "that",
+   "start": 4.0,
+   "end": 4.175,
+   "card": 9
+  },
+  {
+   "word": "room",
+   "start": 4.175,
+   "end": 4.35,
+   "card": 9
+  },
+  {
+   "word": "was",
+   "start": 4.35,
+   "end": 4.525,
+   "card": 9
+  },
+  {
+   "word": "going",
+   "start": 4.525,
+   "end": 4.7,
+   "card": 9
+  },
+  {
+   "word": "to",
+   "start": 4.8,
+   "end": 5.075,
+   "card": 10
+  },
+  {
+   "word": "lose",
+   "start": 5.075,
+   "end": 5.35,
+   "card": 10
+  },
+  {
+   "word": "their",
+   "start": 5.35,
+   "end": 5.625,
+   "card": 10
+  },
+  {
+   "word": "job,",
+   "start": 5.625,
+   "end": 5.9,
+   "card": 10
+  },
+  {
+   "word": "and",
+   "start": 6.4,
+   "end": 6.601,
+   "card": 11
+  },
+  {
+   "word": "honestly,",
+   "start": 6.601,
+   "end": 7.1,
+   "card": 11
+  },
+  {
+   "word": "I'd",
+   "start": 7.6,
+   "end": 7.775,
+   "card": 12
+  },
+  {
+   "word": "felt",
+   "start": 7.775,
+   "end": 7.95,
+   "card": 12
+  },
+  {
+   "word": "that",
+   "start": 7.95,
+   "end": 8.125,
+   "card": 12
+  },
+  {
+   "word": "same",
+   "start": 8.125,
+   "end": 8.3,
+   "card": 12
+  },
+  {
+   "word": "dread.",
+   "start": 8.4,
+   "end": 8.9,
+   "card": 13
+  }
+ ],
+ [
+  {
+   "word": "So",
+   "start": 0.4,
+   "end": 0.601,
+   "card": 14
+  },
+  {
+   "word": "I",
+   "start": 0.601,
+   "end": 0.801,
+   "card": 14
+  },
+  {
+   "word": "explained",
+   "start": 0.801,
+   "end": 1.299,
+   "card": 14
+  },
+  {
+   "word": "that",
+   "start": 1.299,
+   "end": 1.5,
+   "card": 14
+  },
+  {
+   "word": "every",
+   "start": 1.6,
+   "end": 1.992,
+   "card": 15
+  },
+  {
+   "word": "role",
+   "start": 1.992,
+   "end": 2.267,
+   "card": 15
+  },
+  {
+   "word": "would",
+   "start": 2.267,
+   "end": 2.425,
+   "card": 15
+  },
+  {
+   "word": "transform",
+   "start": 2.425,
+   "end": 2.7,
+   "card": 15
+  },
+  {
+   "word": "completely,",
+   "start": 2.8,
+   "end": 3.595,
+   "card": 16
+  },
+  {
+   "word": "and",
+   "start": 3.595,
+   "end": 3.841,
+   "card": 16
+  },
+  {
+   "word": "that",
+   "start": 3.841,
+   "end": 4.088,
+   "card": 16
+  },
+  {
+   "word": "everyone",
+   "start": 4.088,
+   "end": 4.7,
+   "card": 16
+  },
+  {
+   "word": "across",
+   "start": 4.8,
+   "end": 5.229,
+   "card": 17
+  },
+  {
+   "word": "the",
+   "start": 5.229,
+   "end": 5.476,
+   "card": 17
+  },
+  {
+   "word": "organisation",
+   "start": 5.476,
+   "end": 6.453,
+   "card": 17
+  },
+  {
+   "word": "would",
+   "start": 6.453,
+   "end": 6.7,
+   "card": 17
+  },
+  {
+   "word": "learn",
+   "start": 6.8,
+   "end": 7.001,
+   "card": 18
+  },
+  {
+   "word": "artificial",
+   "start": 7.001,
+   "end": 7.651,
+   "card": 18
+  },
+  {
+   "word": "intelligence",
+   "start": 7.651,
+   "end": 8.3,
+   "card": 18
+  },
+  {
+   "word": "through",
+   "start": 8.4,
+   "end": 8.575,
+   "card": 19
+  },
+  {
+   "word": "their",
+   "start": 8.575,
+   "end": 8.75,
+   "card": 19
+  },
+  {
+   "word": "own",
+   "start": 8.75,
+   "end": 8.925,
+   "card": 19
+  },
+  {
+   "word": "work.",
+   "start": 8.925,
+   "end": 9.1,
+   "card": 19
+  }
+ ],
+ [
+  {
+   "word": "Today",
+   "start": 1.2,
+   "end": 1.549,
+   "card": 20
+  },
+  {
+   "word": "GoTeam",
+   "start": 1.549,
+   "end": 1.899,
+   "card": 20
+  },
+  {
+   "word": "has",
+   "start": 1.899,
+   "end": 2.099,
+   "card": 20
+  },
+  {
+   "word": "grown",
+   "start": 2.099,
+   "end": 2.3,
+   "card": 20
+  },
+  {
+   "word": "past",
+   "start": 2.4,
+   "end": 2.674,
+   "card": 21
+  },
+  {
+   "word": "twelve",
+   "start": 2.674,
+   "end": 2.947,
+   "card": 21
+  },
+  {
+   "word": "hundred",
+   "start": 2.947,
+   "end": 3.424,
+   "card": 21
+  },
+  {
+   "word": "people,",
+   "start": 3.424,
+   "end": 3.9,
+   "card": 21
+  },
+  {
+   "word": "and",
+   "start": 4.0,
+   "end": 4.232,
+   "card": 22
+  },
+  {
+   "word": "my",
+   "start": 4.232,
+   "end": 4.464,
+   "card": 22
+  },
+  {
+   "word": "answer",
+   "start": 4.464,
+   "end": 4.868,
+   "card": 22
+  },
+  {
+   "word": "is",
+   "start": 4.868,
+   "end": 5.1,
+   "card": 22
+  },
+  {
+   "word": "the",
+   "start": 5.2,
+   "end": 5.55,
+   "card": 23
+  },
+  {
+   "word": "same,",
+   "start": 5.55,
+   "end": 5.9,
+   "card": 23
+  },
+  {
+   "word": "your",
+   "start": 6.4,
+   "end": 6.575,
+   "card": 24
+  },
+  {
+   "word": "job",
+   "start": 6.575,
+   "end": 6.75,
+   "card": 24
+  },
+  {
+   "word": "will",
+   "start": 6.75,
+   "end": 6.925,
+   "card": 24
+  },
+  {
+   "word": "change,",
+   "start": 6.925,
+   "end": 7.1,
+   "card": 24
+  },
+  {
+   "word": "and",
+   "start": 7.6,
+   "end": 7.875,
+   "card": 25
+  },
+  {
+   "word": "we'll",
+   "start": 7.875,
+   "end": 8.15,
+   "card": 25
+  },
+  {
+   "word": "make",
+   "start": 8.15,
+   "end": 8.425,
+   "card": 25
+  },
+  {
+   "word": "you",
+   "start": 8.425,
+   "end": 8.7,
+   "card": 25
+  },
+  {
+   "word": "ready.",
+   "start": 8.9,
+   "end": 9.6,
+   "card": 26
+  }
+ ]
+]

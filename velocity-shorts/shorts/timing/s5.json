@@ -1,0 +1,532 @@
+[
+ [
+  {
+   "word": "Recently",
+   "start": 1.6,
+   "end": 2.279,
+   "card": 0
+  },
+  {
+   "word": "I",
+   "start": 2.279,
+   "end": 2.553,
+   "card": 0
+  },
+  {
+   "word": "sat",
+   "start": 2.553,
+   "end": 2.826,
+   "card": 0
+  },
+  {
+   "word": "in",
+   "start": 2.826,
+   "end": 3.1,
+   "card": 0
+  },
+  {
+   "word": "the",
+   "start": 3.2,
+   "end": 3.275,
+   "card": 1
+  },
+  {
+   "word": "back",
+   "start": 3.275,
+   "end": 3.35,
+   "card": 1
+  },
+  {
+   "word": "of",
+   "start": 3.35,
+   "end": 3.425,
+   "card": 1
+  },
+  {
+   "word": "a",
+   "start": 3.425,
+   "end": 3.5,
+   "card": 1
+  },
+  {
+   "word": "car",
+   "start": 3.6,
+   "end": 3.916,
+   "card": 2
+  },
+  {
+   "word": "in",
+   "start": 3.916,
+   "end": 4.233,
+   "card": 2
+  },
+  {
+   "word": "traffic,",
+   "start": 4.233,
+   "end": 4.784,
+   "card": 2
+  },
+  {
+   "word": "with",
+   "start": 4.784,
+   "end": 5.1,
+   "card": 2
+  },
+  {
+   "word": "three",
+   "start": 5.2,
+   "end": 5.474,
+   "card": 3
+  },
+  {
+   "word": "laptops",
+   "start": 5.474,
+   "end": 5.95,
+   "card": 3
+  },
+  {
+   "word": "open",
+   "start": 5.95,
+   "end": 6.426,
+   "card": 3
+  },
+  {
+   "word": "and",
+   "start": 6.426,
+   "end": 6.7,
+   "card": 3
+  },
+  {
+   "word": "three",
+   "start": 6.8,
+   "end": 7.041,
+   "card": 4
+  },
+  {
+   "word": "different",
+   "start": 7.041,
+   "end": 7.639,
+   "card": 4
+  },
+  {
+   "word": "AI",
+   "start": 7.639,
+   "end": 7.88,
+   "card": 4
+  },
+  {
+   "word": "agents",
+   "start": 7.88,
+   "end": 8.3,
+   "card": 4
+  },
+  {
+   "word": "running",
+   "start": 8.4,
+   "end": 8.726,
+   "card": 5
+  },
+  {
+   "word": "at",
+   "start": 8.726,
+   "end": 8.913,
+   "card": 5
+  },
+  {
+   "word": "once.",
+   "start": 8.913,
+   "end": 9.1,
+   "card": 5
+  }
+ ],
+ [
+  {
+   "word": "One",
+   "start": 1.2,
+   "end": 1.401,
+   "card": 6
+  },
+  {
+   "word": "I",
+   "start": 1.401,
+   "end": 1.601,
+   "card": 6
+  },
+  {
+   "word": "ignored",
+   "start": 1.601,
+   "end": 2.099,
+   "card": 6
+  },
+  {
+   "word": "for",
+   "start": 2.099,
+   "end": 2.3,
+   "card": 6
+  },
+  {
+   "word": "half",
+   "start": 2.4,
+   "end": 2.5,
+   "card": 7
+  },
+  {
+   "word": "an",
+   "start": 2.5,
+   "end": 2.6,
+   "card": 7
+  },
+  {
+   "word": "hour,",
+   "start": 2.6,
+   "end": 2.7,
+   "card": 7
+  },
+  {
+   "word": "another",
+   "start": 2.8,
+   "end": 3.313,
+   "card": 8
+  },
+  {
+   "word": "I",
+   "start": 3.313,
+   "end": 3.52,
+   "card": 8
+  },
+  {
+   "word": "monitored",
+   "start": 3.52,
+   "end": 4.187,
+   "card": 8
+  },
+  {
+   "word": "every",
+   "start": 4.187,
+   "end": 4.7,
+   "card": 8
+  },
+  {
+   "word": "few",
+   "start": 4.8,
+   "end": 4.944,
+   "card": 9
+  },
+  {
+   "word": "minutes,",
+   "start": 4.944,
+   "end": 5.3,
+   "card": 9
+  },
+  {
+   "word": "and",
+   "start": 5.6,
+   "end": 5.832,
+   "card": 10
+  },
+  {
+   "word": "the",
+   "start": 5.832,
+   "end": 6.064,
+   "card": 10
+  },
+  {
+   "word": "third",
+   "start": 6.064,
+   "end": 6.296,
+   "card": 10
+  },
+  {
+   "word": "needed",
+   "start": 6.296,
+   "end": 6.7,
+   "card": 10
+  },
+  {
+   "word": "me",
+   "start": 6.8,
+   "end": 7.025,
+   "card": 11
+  },
+  {
+   "word": "collaborating",
+   "start": 7.025,
+   "end": 7.917,
+   "card": 11
+  },
+  {
+   "word": "right",
+   "start": 7.917,
+   "end": 8.142,
+   "card": 11
+  },
+  {
+   "word": "alongside",
+   "start": 8.142,
+   "end": 8.7,
+   "card": 11
+  }
+ ],
+ [
+  {
+   "word": "We",
+   "start": 0.0,
+   "end": 0.274,
+   "card": 12
+  },
+  {
+   "word": "already",
+   "start": 0.274,
+   "end": 0.953,
+   "card": 12
+  },
+  {
+   "word": "drive",
+   "start": 0.953,
+   "end": 1.226,
+   "card": 12
+  },
+  {
+   "word": "this",
+   "start": 1.226,
+   "end": 1.5,
+   "card": 12
+  },
+  {
+   "word": "way,",
+   "start": 1.6,
+   "end": 1.874,
+   "card": 13
+  },
+  {
+   "word": "with",
+   "start": 1.874,
+   "end": 2.147,
+   "card": 13
+  },
+  {
+   "word": "parking",
+   "start": 2.147,
+   "end": 2.624,
+   "card": 13
+  },
+  {
+   "word": "sensors,",
+   "start": 2.624,
+   "end": 3.1,
+   "card": 13
+  },
+  {
+   "word": "lane",
+   "start": 3.6,
+   "end": 4.001,
+   "card": 14
+  },
+  {
+   "word": "assist,",
+   "start": 4.001,
+   "end": 4.7,
+   "card": 14
+  },
+  {
+   "word": "cruise",
+   "start": 4.8,
+   "end": 5.17,
+   "card": 15
+  },
+  {
+   "word": "control",
+   "start": 5.17,
+   "end": 5.813,
+   "card": 15
+  },
+  {
+   "word": "and",
+   "start": 5.813,
+   "end": 6.183,
+   "card": 15
+  },
+  {
+   "word": "self-driving,",
+   "start": 6.183,
+   "end": 7.1,
+   "card": 15
+  },
+  {
+   "word": "each",
+   "start": 7.2,
+   "end": 7.432,
+   "card": 16
+  },
+  {
+   "word": "handing",
+   "start": 7.432,
+   "end": 7.836,
+   "card": 16
+  },
+  {
+   "word": "the",
+   "start": 7.836,
+   "end": 8.068,
+   "card": 16
+  },
+  {
+   "word": "car",
+   "start": 8.068,
+   "end": 8.3,
+   "card": 16
+  },
+  {
+   "word": "more",
+   "start": 8.4,
+   "end": 8.523,
+   "card": 17
+  },
+  {
+   "word": "responsibility.",
+   "start": 8.523,
+   "end": 9.1,
+   "card": 17
+  }
+ ],
+ [
+  {
+   "word": "Yet",
+   "start": 0.8,
+   "end": 0.977,
+   "card": 18
+  },
+  {
+   "word": "businesses",
+   "start": 0.977,
+   "end": 1.546,
+   "card": 18
+  },
+  {
+   "word": "treat",
+   "start": 1.546,
+   "end": 1.723,
+   "card": 18
+  },
+  {
+   "word": "AI",
+   "start": 1.723,
+   "end": 1.9,
+   "card": 18
+  },
+  {
+   "word": "as",
+   "start": 2.0,
+   "end": 2.316,
+   "card": 19
+  },
+  {
+   "word": "all",
+   "start": 2.316,
+   "end": 2.633,
+   "card": 19
+  },
+  {
+   "word": "or",
+   "start": 2.633,
+   "end": 2.949,
+   "card": 19
+  },
+  {
+   "word": "nothing,",
+   "start": 2.949,
+   "end": 3.5,
+   "card": 19
+  },
+  {
+   "word": "so",
+   "start": 4.0,
+   "end": 4.143,
+   "card": 20
+  },
+  {
+   "word": "choose",
+   "start": 4.143,
+   "end": 4.286,
+   "card": 20
+  },
+  {
+   "word": "deliberately",
+   "start": 4.286,
+   "end": 4.957,
+   "card": 20
+  },
+  {
+   "word": "how",
+   "start": 4.957,
+   "end": 5.1,
+   "card": 20
+  },
+  {
+   "word": "much",
+   "start": 5.2,
+   "end": 5.516,
+   "card": 21
+  },
+  {
+   "word": "control",
+   "start": 5.516,
+   "end": 6.067,
+   "card": 21
+  },
+  {
+   "word": "each",
+   "start": 6.067,
+   "end": 6.384,
+   "card": 21
+  },
+  {
+   "word": "task",
+   "start": 6.384,
+   "end": 6.7,
+   "card": 21
+  },
+  {
+   "word": "deserves,",
+   "start": 6.8,
+   "end": 7.479,
+   "card": 22
+  },
+  {
+   "word": "as",
+   "start": 7.479,
+   "end": 7.753,
+   "card": 22
+  },
+  {
+   "word": "you",
+   "start": 7.753,
+   "end": 8.026,
+   "card": 22
+  },
+  {
+   "word": "would",
+   "start": 8.026,
+   "end": 8.3,
+   "card": 22
+  },
+  {
+   "word": "behind",
+   "start": 8.4,
+   "end": 8.726,
+   "card": 23
+  },
+  {
+   "word": "the",
+   "start": 8.726,
+   "end": 8.913,
+   "card": 23
+  },
+  {
+   "word": "wheel.",
+   "start": 8.913,
+   "end": 9.1,
+   "card": 23
+  }
+ ]
+]

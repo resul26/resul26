@@ -1,0 +1,514 @@
+[
+ [
+  {
+   "word": "Most",
+   "start": 1.2,
+   "end": 1.401,
+   "card": 0
+  },
+  {
+   "word": "companies",
+   "start": 1.401,
+   "end": 1.899,
+   "card": 0
+  },
+  {
+   "word": "choose",
+   "start": 1.899,
+   "end": 2.099,
+   "card": 0
+  },
+  {
+   "word": "their",
+   "start": 2.099,
+   "end": 2.3,
+   "card": 0
+  },
+  {
+   "word": "AI",
+   "start": 2.4,
+   "end": 2.632,
+   "card": 1
+  },
+  {
+   "word": "projects",
+   "start": 2.632,
+   "end": 3.036,
+   "card": 1
+  },
+  {
+   "word": "in",
+   "start": 3.036,
+   "end": 3.268,
+   "card": 1
+  },
+  {
+   "word": "a",
+   "start": 3.268,
+   "end": 3.5,
+   "card": 1
+  },
+  {
+   "word": "boardroom.",
+   "start": 3.6,
+   "end": 4.3,
+   "card": 2
+  },
+  {
+   "word": "They",
+   "start": 4.8,
+   "end": 5.074,
+   "card": 3
+  },
+  {
+   "word": "score",
+   "start": 5.074,
+   "end": 5.347,
+   "card": 3
+  },
+  {
+   "word": "forty",
+   "start": 5.347,
+   "end": 5.824,
+   "card": 3
+  },
+  {
+   "word": "ideas",
+   "start": 5.824,
+   "end": 6.3,
+   "card": 3
+  },
+  {
+   "word": "before",
+   "start": 6.4,
+   "end": 6.82,
+   "card": 4
+  },
+  {
+   "word": "anyone",
+   "start": 6.82,
+   "end": 7.239,
+   "card": 4
+  },
+  {
+   "word": "has",
+   "start": 7.239,
+   "end": 7.48,
+   "card": 4
+  },
+  {
+   "word": "touched",
+   "start": 7.48,
+   "end": 7.9,
+   "card": 4
+  },
+  {
+   "word": "the",
+   "start": 8.0,
+   "end": 8.233,
+   "card": 5
+  },
+  {
+   "word": "real",
+   "start": 8.233,
+   "end": 8.467,
+   "card": 5
+  },
+  {
+   "word": "work.",
+   "start": 8.467,
+   "end": 8.7,
+   "card": 5
+  }
+ ],
+ [
+  {
+   "word": "There",
+   "start": 1.6,
+   "end": 1.663,
+   "card": 6
+  },
+  {
+   "word": "is",
+   "start": 1.663,
+   "end": 1.727,
+   "card": 6
+  },
+  {
+   "word": "a",
+   "start": 1.727,
+   "end": 1.79,
+   "card": 6
+  },
+  {
+   "word": "better",
+   "start": 1.79,
+   "end": 1.9,
+   "card": 6
+  },
+  {
+   "word": "first",
+   "start": 2.0,
+   "end": 2.35,
+   "card": 7
+  },
+  {
+   "word": "move.",
+   "start": 2.35,
+   "end": 2.7,
+   "card": 7
+  },
+  {
+   "word": "Open",
+   "start": 3.6,
+   "end": 4.004,
+   "card": 8
+  },
+  {
+   "word": "one",
+   "start": 4.004,
+   "end": 4.236,
+   "card": 8
+  },
+  {
+   "word": "safe",
+   "start": 4.236,
+   "end": 4.468,
+   "card": 8
+  },
+  {
+   "word": "front",
+   "start": 4.468,
+   "end": 4.7,
+   "card": 8
+  },
+  {
+   "word": "door",
+   "start": 4.8,
+   "end": 4.975,
+   "card": 9
+  },
+  {
+   "word": "to",
+   "start": 4.975,
+   "end": 5.15,
+   "card": 9
+  },
+  {
+   "word": "the",
+   "start": 5.15,
+   "end": 5.325,
+   "card": 9
+  },
+  {
+   "word": "tools,",
+   "start": 5.325,
+   "end": 5.5,
+   "card": 9
+  },
+  {
+   "word": "and",
+   "start": 5.6,
+   "end": 5.841,
+   "card": 10
+  },
+  {
+   "word": "let",
+   "start": 5.841,
+   "end": 6.082,
+   "card": 10
+  },
+  {
+   "word": "every",
+   "start": 6.082,
+   "end": 6.68,
+   "card": 10
+  },
+  {
+   "word": "single",
+   "start": 6.68,
+   "end": 7.1,
+   "card": 10
+  },
+  {
+   "word": "person",
+   "start": 7.2,
+   "end": 7.627,
+   "card": 11
+  },
+  {
+   "word": "walk",
+   "start": 7.627,
+   "end": 7.873,
+   "card": 11
+  },
+  {
+   "word": "inside.",
+   "start": 7.873,
+   "end": 8.3,
+   "card": 11
+  }
+ ],
+ [
+  {
+   "word": "Then",
+   "start": 1.2,
+   "end": 1.494,
+   "card": 12
+  },
+  {
+   "word": "simply",
+   "start": 1.494,
+   "end": 2.006,
+   "card": 12
+  },
+  {
+   "word": "watch.",
+   "start": 2.006,
+   "end": 2.3,
+   "card": 12
+  },
+  {
+   "word": "A",
+   "start": 3.2,
+   "end": 3.375,
+   "card": 13
+  },
+  {
+   "word": "few",
+   "start": 3.375,
+   "end": 3.55,
+   "card": 13
+  },
+  {
+   "word": "desks",
+   "start": 3.55,
+   "end": 3.725,
+   "card": 13
+  },
+  {
+   "word": "light",
+   "start": 3.725,
+   "end": 3.9,
+   "card": 13
+  },
+  {
+   "word": "up,",
+   "start": 4.0,
+   "end": 4.232,
+   "card": 14
+  },
+  {
+   "word": "and",
+   "start": 4.232,
+   "end": 4.464,
+   "card": 14
+  },
+  {
+   "word": "those",
+   "start": 4.464,
+   "end": 4.696,
+   "card": 14
+  },
+  {
+   "word": "people",
+   "start": 4.696,
+   "end": 5.1,
+   "card": 14
+  },
+  {
+   "word": "build",
+   "start": 5.2,
+   "end": 5.474,
+   "card": 15
+  },
+  {
+   "word": "things",
+   "start": 5.474,
+   "end": 5.747,
+   "card": 15
+  },
+  {
+   "word": "nobody",
+   "start": 5.747,
+   "end": 6.426,
+   "card": 15
+  },
+  {
+   "word": "in",
+   "start": 6.426,
+   "end": 6.7,
+   "card": 15
+  },
+  {
+   "word": "the",
+   "start": 6.8,
+   "end": 7.001,
+   "card": 16
+  },
+  {
+   "word": "boardroom",
+   "start": 7.001,
+   "end": 7.35,
+   "card": 16
+  },
+  {
+   "word": "would",
+   "start": 7.35,
+   "end": 7.551,
+   "card": 16
+  },
+  {
+   "word": "ever",
+   "start": 7.551,
+   "end": 7.9,
+   "card": 16
+  },
+  {
+   "word": "have",
+   "start": 8.0,
+   "end": 8.118,
+   "card": 17
+  },
+  {
+   "word": "imagined.",
+   "start": 8.118,
+   "end": 8.5,
+   "card": 17
+  }
+ ],
+ [
+  {
+   "word": "Those",
+   "start": 0.8,
+   "end": 1.041,
+   "card": 18
+  },
+  {
+   "word": "glowing",
+   "start": 1.041,
+   "end": 1.461,
+   "card": 18
+  },
+  {
+   "word": "windows",
+   "start": 1.461,
+   "end": 1.88,
+   "card": 18
+  },
+  {
+   "word": "become",
+   "start": 1.88,
+   "end": 2.3,
+   "card": 18
+  },
+  {
+   "word": "your",
+   "start": 2.4,
+   "end": 2.95,
+   "card": 19
+  },
+  {
+   "word": "map.",
+   "start": 2.95,
+   "end": 3.5,
+   "card": 19
+  },
+  {
+   "word": "Begin",
+   "start": 3.6,
+   "end": 3.949,
+   "card": 20
+  },
+  {
+   "word": "from",
+   "start": 3.949,
+   "end": 4.15,
+   "card": 20
+  },
+  {
+   "word": "the",
+   "start": 4.15,
+   "end": 4.351,
+   "card": 20
+  },
+  {
+   "word": "bottom,",
+   "start": 4.351,
+   "end": 4.7,
+   "card": 20
+  },
+  {
+   "word": "and",
+   "start": 4.8,
+   "end": 5.032,
+   "card": 21
+  },
+  {
+   "word": "only",
+   "start": 5.032,
+   "end": 5.436,
+   "card": 21
+  },
+  {
+   "word": "then",
+   "start": 5.436,
+   "end": 5.668,
+   "card": 21
+  },
+  {
+   "word": "go",
+   "start": 5.668,
+   "end": 5.9,
+   "card": 21
+  },
+  {
+   "word": "top-down,",
+   "start": 6.0,
+   "end": 6.532,
+   "card": 22
+  },
+  {
+   "word": "wherever",
+   "start": 6.532,
+   "end": 7.289,
+   "card": 22
+  },
+  {
+   "word": "the",
+   "start": 7.289,
+   "end": 7.595,
+   "card": 22
+  },
+  {
+   "word": "work",
+   "start": 7.595,
+   "end": 7.9,
+   "card": 22
+  },
+  {
+   "word": "will",
+   "start": 8.0,
+   "end": 8.275,
+   "card": 23
+  },
+  {
+   "word": "not",
+   "start": 8.275,
+   "end": 8.55,
+   "card": 23
+  },
+  {
+   "word": "get",
+   "start": 8.55,
+   "end": 8.825,
+   "card": 23
+  },
+  {
+   "word": "stuck.",
+   "start": 8.825,
+   "end": 9.1,
+   "card": 23
+  }
+ ]
+]
